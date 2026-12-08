@@ -172,8 +172,8 @@ main > .section .carousel-wrapper {
 }
 
 main .carousel {
-    --frescopa-maroon: #5c1a1f;
-    --frescopa-maroon-dark: #43121a;
+    --frescopa-blue: #1a4b8c;
+    --frescopa-blue-dark: #123563;
     --frescopa-gold: #e9a23b;
     --frescopa-cream: #f8f1e7;
     --frescopa-text: #4a3a36;
@@ -220,7 +220,7 @@ main .carousel .carousel-slide-content :is(h1, h2) {
     font-weight: 400;
     line-height: 1.15;
     text-align: left;
-    color: var(--frescopa-maroon);
+    color: var(--frescopa-blue);
 }
 
 main .carousel .carousel-slide-content p {
@@ -234,9 +234,9 @@ main .carousel .carousel-slide-content p {
 main .carousel .carousel-slide-content a.button:any-link {
     margin: 0;
     padding: 10px 28px;
-    border: 2px solid var(--frescopa-maroon);
+    border: 2px solid var(--frescopa-blue);
     border-radius: 999px;
-    background-color: var(--frescopa-maroon);
+    background-color: var(--frescopa-blue);
     color: #fff;
 }
 
@@ -244,7 +244,7 @@ main .carousel .carousel-slide-content a.button:hover,
 main .carousel .carousel-slide-content a.button:focus-visible {
     border-color: var(--frescopa-gold);
     background-color: var(--frescopa-gold);
-    color: var(--frescopa-maroon-dark);
+    color: var(--frescopa-blue-dark);
 }
 
 main .carousel .carousel-slide-indicators {
@@ -258,14 +258,14 @@ main .carousel .carousel-slide-indicators {
 main .carousel .carousel-slide-indicator button {
     width: 10px;
     height: 10px;
-    background-color: rgb(92 26 31 / 25%);
+    background-color: rgb(26 75 140 / 25%);
     transition: background-color 0.2s, width 0.2s;
 }
 
 main .carousel .carousel-slide-indicator button:disabled,
 main .carousel .carousel-slide-indicator button:hover,
 main .carousel .carousel-slide-indicator button:focus-visible {
-    background-color: var(--frescopa-maroon);
+    background-color: var(--frescopa-blue);
 }
 
 main .carousel .carousel-slide-indicator button:disabled {
